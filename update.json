@@ -1,0 +1,14 @@
+{
+    "url":  "https://raw.githubusercontent.com/hgsx-frame/CASPA/main/victory.exe",
+    "launcherSha256":  "84609F166971CE429160D5366427E87E7121A62610773DE16091565CE490385C",
+    "resetCache":  true,
+    "launcherSize":  83456,
+    "size":  18990592,
+    "version":  "rt-test-14",
+    "notes":  "Actualizacion desde GitHub.",
+    "launcherVersion":  "2.0.3",
+    "sha256":  "FDC9E229BC8904BE0C1B6D9BE9EB042C4FB38BD129CBE9F9DFC7A6862CBF43C3",
+    "sourceUrl":  "https://raw.githubusercontent.com/hgsx-frame/CASPA/main/Broadside-RT-rt-test-14-src.zip",
+    "sourceSha256":  "C5BA28C726F0C9913A567BEAD6FBFE024DA33EFB7BAE2B641C05F68C7962EA4D",
+    "launcherUrl":  "https://raw.githubusercontent.com/hgsx-frame/CASPA/main/Iniciar CASPA v2.0.2.exe"
+}
